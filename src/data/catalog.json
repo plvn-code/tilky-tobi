@@ -1,0 +1,3645 @@
+{
+ "products": [
+  {
+   "slug": "komplekt-merezhyvo-sitochka",
+   "cat": "sets",
+   "fabric": "lace",
+   "name": {
+    "ru": "Комплект з мережива та сіточки"
+   },
+   "price": 995,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "B",
+    "C",
+    "D"
+   ],
+   "lead": {
+    "ru": "Мереживо високої якості в поєднанні з сіточкою — комплект, у якому почуваєшся особливою і який максимально комфортно сидить на тілі."
+   },
+   "details": [
+    {
+     "ru": "Розмір — за чашкою: B, C, D"
+    },
+    {
+     "ru": "Об’єм підберемо в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dck8OWXjHcj_3",
+      "DgM02LYR6-o_f1"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "Dck8OWXjHcj_4",
+      "Dck8OWXjHcj_5",
+      "Dck8OWXjHcj_1"
+     ]
+    },
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "Dck8OWXjHcj_2",
+      "DgM02LYR6-o_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "Dck8OWXjHcj_3",
+    "DgM02LYR6-o_f1",
+    "Dck8OWXjHcj_4",
+    "Dck8OWXjHcj_5",
+    "Dck8OWXjHcj_1",
+    "Dck8OWXjHcj_2",
+    "DgM02LYR6-o_f5"
+   ],
+   "source": "DgM02LYR6-o",
+   "date": "2026-11-26",
+   "isNew": true
+  },
+  {
+   "slug": "komplekt-balconette-bavovna",
+   "cat": "sets",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Бавовняний комплект з балконетом"
+   },
+   "price": 750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "Комплект із натуральної бавовни: бюстгальтер-балконет красиво підкреслює форму грудей, а трусики з регульованими бретелями адаптуються до фігури. Біла обробка по краях — ніжний мереживний акцент."
+   },
+   "details": [
+    {
+     "ru": "Натуральна бавовна"
+    },
+    {
+     "ru": "Чашка A/B"
+    },
+    {
+     "ru": "Об’єми 75 · 80 · 85"
+    },
+    {
+     "ru": "Трусики з регульованими бретелями"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfrvtxTjD4d_0",
+      "DfrvtxTjD4d_1"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#d8c3dc",
+     "photos": [
+      "DfrvtxTjD4d_2",
+      "DfrvtxTjD4d_3"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfrvtxTjD4d_4",
+      "DfrvtxTjD4d_5"
+     ]
+    },
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#b9cfe6",
+     "photos": [
+      "DfrvtxTjD4d_6",
+      "DfrvtxTjD4d_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DfrvtxTjD4d_0",
+    "DfrvtxTjD4d_1",
+    "DfrvtxTjD4d_2",
+    "DfrvtxTjD4d_3",
+    "DfrvtxTjD4d_4",
+    "DfrvtxTjD4d_5",
+    "DfrvtxTjD4d_6",
+    "DfrvtxTjD4d_7"
+   ],
+   "source": "DfrvtxTjD4d",
+   "date": "2026-11-13",
+   "isNew": true
+  },
+  {
+   "slug": "komplekt-znimnyi-lantsiuzhok",
+   "cat": "sets",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Комплект зі знімним ланцюжком"
+   },
+   "price": 800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "Ніжні поєднання кольорів, витончений дизайн і красива деталь — знімний ланцюжок. Без поролону, зручна посадка й особливий вигляд."
+   },
+   "details": [
+    {
+     "ru": "Без поролону, потовщений низ чашки"
+    },
+    {
+     "ru": "Чашки B · C · D"
+    },
+    {
+     "ru": "Об’єми 75 · 80 · 85"
+    },
+    {
+     "ru": "Трусики-стрінги"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Бежевий з червоним"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DfR79I1DJBD_0",
+      "Ddi0eu1jMSA_1",
+      "DfR79I1DJBD_1",
+      "DfR79I1DJBD_2",
+      "Ddi0eu1jMSA_4"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Бежевий з чорним"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Ddi0eu1jMSA_2",
+      "DfR79I1DJBD_3",
+      "DfR79I1DJBD_4",
+      "Ddi0eu1jMSA_5"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "Ddi0eu1jMSA_0",
+      "DfR79I1DJBD_5",
+      "DfR79I1DJBD_6",
+      "DfR79I1DJBD_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DfR79I1DJBD_0",
+    "Ddi0eu1jMSA_1",
+    "DfR79I1DJBD_1",
+    "DfR79I1DJBD_2",
+    "Ddi0eu1jMSA_4",
+    "Ddi0eu1jMSA_2",
+    "DfR79I1DJBD_3",
+    "DfR79I1DJBD_4",
+    "Ddi0eu1jMSA_5",
+    "Ddi0eu1jMSA_0",
+    "DfR79I1DJBD_5",
+    "DfR79I1DJBD_6",
+    "DfR79I1DJBD_7"
+   ],
+   "source": "DfR79I1DJBD",
+   "date": "2026-11-03",
+   "isNew": true
+  },
+  {
+   "slug": "komplekt-sitochka-vyshyvka",
+   "cat": "sets",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Комплект із сіточки з вишивкою"
+   },
+   "price": 999,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "B",
+    "C"
+   ],
+   "lead": {
+    "ru": "Невагома сіточка, витончена вишивка та красивий силует. М’які чашечки повторюють природну форму грудей без зайвого об’єму, а стрінги підкреслюють лінію ніжок."
+   },
+   "details": [
+    {
+     "ru": "Невагомі м’які чашечки"
+    },
+    {
+     "ru": "Трусики-стрінги"
+    },
+    {
+     "ru": "Чашка B, C"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DcBKYdojCp1_0",
+      "DfMzWsFjHv9_1",
+      "DfMzWsFjHv9_3"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DcBKYdojCp1_1",
+      "DfMzWsFjHv9_2",
+      "DcBKYdojCp1_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DcBKYdojCp1_0",
+    "DfMzWsFjHv9_1",
+    "DfMzWsFjHv9_3",
+    "DcBKYdojCp1_1",
+    "DfMzWsFjHv9_2",
+    "DcBKYdojCp1_3"
+   ],
+   "source": "DfMzWsFjHv9",
+   "date": "2026-11-01",
+   "isNew": true
+  },
+  {
+   "slug": "komplekt-perforatsiia",
+   "cat": "sets",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Комплект з перфорацією"
+   },
+   "price": 750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Ідеально все — від ніжної перфорації до красивої посадки на тілі. Бюстик без поролону легко підкреслює природну красу грудей."
+   },
+   "details": [
+    {
+     "ru": "Бюстик без поролону, чашечки A–B"
+    },
+    {
+     "ru": "Стрінги високої посадки з регуляторами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#b9cfe6",
+     "photos": [
+      "De_ySdDMSpr_0",
+      "De_ySdDMSpr_f9"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "De_ySdDMSpr_f4"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#ecb3c4",
+     "photos": [
+      "De_ySdDMSpr_f7"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "De_ySdDMSpr_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "De_ySdDMSpr_0",
+    "De_ySdDMSpr_f9",
+    "De_ySdDMSpr_f4",
+    "De_ySdDMSpr_f7",
+    "De_ySdDMSpr_f6"
+   ],
+   "source": "De_ySdDMSpr",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "dcmr-balaloum-soft",
+   "cat": "sets",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Комплект Dcmr by Balaloum без кісточок"
+   },
+   "price": 1050,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Преміальна якість і комфорт: м’який бюстгальтер без кісточок із тоненьким поролоном і безшовні стрінги, непомітні під одягом."
+   },
+   "details": [
+    {
+     "ru": "Без кісточок, тонкий поролон"
+    },
+    {
+     "ru": "Застібка спереду, перехресна спинка"
+    },
+    {
+     "ru": "Регульовані бретелі"
+    },
+    {
+     "ru": "Безшовні стрінги середньої посадки"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "De1gMp1Mt_t_0",
+      "De1gMp1Mt_t_f3",
+      "De1gMp1Mt_t_f1",
+      "De1gMp1Mt_t_f8"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "De1gMp1Mt_t_f9",
+      "De1gMp1Mt_t_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "De1gMp1Mt_t_0",
+    "De1gMp1Mt_t_f3",
+    "De1gMp1Mt_t_f1",
+    "De1gMp1Mt_t_f8",
+    "De1gMp1Mt_t_f9",
+    "De1gMp1Mt_t_f6"
+   ],
+   "source": "De1gMp1Mt_t",
+   "date": "2026-10-23",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-kaminci-push-up",
+   "cat": "sets",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Комплект push-up зі знімними камінцями"
+   },
+   "price": 1299,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "Трохи блиску, багато спокуси: ніжна сіточка з push-up і розкішні знімні камінці. У комплекті одразу двоє трусиків."
+   },
+   "details": [
+    {
+     "ru": "Push-up"
+    },
+    {
+     "ru": "Знімні камінці"
+    },
+    {
+     "ru": "Двоє трусиків у комплекті"
+    },
+    {
+     "ru": "Чашка B, об’єми 75 · 80 · 85"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "Db8hry2jL_8_0",
+      "DeyzOwHjDXx_7",
+      "Db8hry2jL_8_2",
+      "DeyzOwHjDXx_9",
+      "DeyzOwHjDXx_1"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "Db8hry2jL_8_1",
+      "DeyzOwHjDXx_3",
+      "DeyzOwHjDXx_5",
+      "Db8hry2jL_8_3",
+      "DeyzOwHjDXx_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Db8hry2jL_8_0",
+    "DeyzOwHjDXx_7",
+    "Db8hry2jL_8_2",
+    "DeyzOwHjDXx_9",
+    "DeyzOwHjDXx_1",
+    "Db8hry2jL_8_1",
+    "DeyzOwHjDXx_3",
+    "DeyzOwHjDXx_5",
+    "Db8hry2jL_8_3",
+    "DeyzOwHjDXx_2"
+   ],
+   "source": "DeyzOwHjDXx",
+   "date": "2026-10-22",
+   "isNew": false
+  },
+  {
+   "slug": "balaloum-noir",
+   "cat": "sets",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживний комплект Balaloum"
+   },
+   "price": 1200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "Комплект від бренду Balaloum, створений для того, щоб почуватися божественно без особливого приводу."
+   },
+   "details": [
+    {
+     "ru": "Чашечка B · C"
+    },
+    {
+     "ru": "Об’єми 75 · 80 · 85"
+    },
+    {
+     "ru": "Кількість обмежена — уточнюйте наявність розміру"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний з тілесним"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DewhYGOs95M_0",
+      "DewhYGOs95M_f6",
+      "DewhYGOs95M_f3",
+      "DewhYGOs95M_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DewhYGOs95M_0",
+    "DewhYGOs95M_f6",
+    "DewhYGOs95M_f3",
+    "DewhYGOs95M_f9"
+   ],
+   "source": "DewhYGOs95M",
+   "date": "2026-10-21",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-merezhyvo-bez-kistochok",
+   "cat": "sets",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживний комплект без кісточок"
+   },
+   "price": 350,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Ніжне мереживо, м’які чашечки без кісточок і красива посадка — щоб почуватися привабливою навіть у найзвичайніший день."
+   },
+   "details": [
+    {
+     "ru": "М’які чашечки без кісточок"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Det6_WqDh0-_1",
+      "Det6_WqDh0-_0",
+      "Det6_WqDh0-_2"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#ecb3c4",
+     "photos": [
+      "Det6_WqDh0-_4",
+      "Det6_WqDh0-_3",
+      "Det6_WqDh0-_5",
+      "Det6_WqDh0-_6"
+     ]
+    }
+   ],
+   "photos": [
+    "Det6_WqDh0-_1",
+    "Det6_WqDh0-_0",
+    "Det6_WqDh0-_2",
+    "Det6_WqDh0-_4",
+    "Det6_WqDh0-_3",
+    "Det6_WqDh0-_5",
+    "Det6_WqDh0-_6"
+   ],
+   "source": "Det6_WqDh0-",
+   "date": "2026-10-20",
+   "isNew": false
+  },
+  {
+   "slug": "balaloum-cream-lace",
+   "cat": "sets",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживний комплект Balaloum Cream"
+   },
+   "price": 1250,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "Ніжність, вишуканість і неймовірний комфорт: дуже м’якеньке мереживо, яке виглядає розкішно і зручно сидить на тілі."
+   },
+   "details": [
+    {
+     "ru": "Чашка B / C"
+    },
+    {
+     "ru": "Об’єми 75 · 80 · 85"
+    },
+    {
+     "ru": "Трусики M · L · XL"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DeNKPMMjEBY_0",
+      "DeNKPMMjEBY_1",
+      "DeNKPMMjEBY_2",
+      "DeNKPMMjEBY_3",
+      "DeNKPMMjEBY_4"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DeNKPMMjEBY_5",
+      "DeNKPMMjEBY_6",
+      "DeNKPMMjEBY_7",
+      "DeNKPMMjEBY_8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeNKPMMjEBY_0",
+    "DeNKPMMjEBY_1",
+    "DeNKPMMjEBY_2",
+    "DeNKPMMjEBY_3",
+    "DeNKPMMjEBY_4",
+    "DeNKPMMjEBY_5",
+    "DeNKPMMjEBY_6",
+    "DeNKPMMjEBY_7",
+    "DeNKPMMjEBY_8"
+   ],
+   "source": "DeNKPMMjEBY",
+   "date": "2026-10-07",
+   "isNew": false
+  },
+  {
+   "slug": "dcmr-balaloum-lace",
+   "cat": "sets",
+   "fabric": "lace",
+   "name": {
+    "ru": "Комплект Dcmr by Balaloum Lace"
+   },
+   "price": 1450,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "Преміальна якість, яка відчувається з першого дотику: мереживний бюстик на кісточках без push-up і мереживні трусики-бразилійки."
+   },
+   "details": [
+    {
+     "ru": "Тонкий поролон, без push-up"
+    },
+    {
+     "ru": "Кісточки для гарної підтримки"
+    },
+    {
+     "ru": "Знімні регульовані бретелі"
+    },
+    {
+     "ru": "Чашка B, C"
+    },
+    {
+     "ru": "Об’єми 75 · 80 · 85"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DeHQBmGjGae_3",
+      "DeHQBmGjGae_2"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DeHQBmGjGae_4",
+      "DeHQBmGjGae_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DeHQBmGjGae_3",
+    "DeHQBmGjGae_2",
+    "DeHQBmGjGae_4",
+    "DeHQBmGjGae_1"
+   ],
+   "source": "DeHQBmGjGae",
+   "date": "2026-10-20",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-merezhyvnyi-classic",
+   "cat": "sets",
+   "fabric": "lace",
+   "name": {
+    "ru": "Ніжний мереживний комплект"
+   },
+   "price": 650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85",
+    "90"
+   ],
+   "lead": {
+    "ru": "Бюстгальтер добре підтримує груди й формує красиву посадку, а комфортні трусики чудово сідають по фігурі."
+   },
+   "details": [
+    {
+     "ru": "Чашка B, C, D"
+    },
+    {
+     "ru": "Об’єми 75 · 80 · 85 · 90"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DdykPPEDFS9_0",
+      "DdykPPEDFS9_3",
+      "DdykPPEDFS9_5"
+     ]
+    },
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DdykPPEDFS9_1",
+      "DdykPPEDFS9_4"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdykPPEDFS9_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DdykPPEDFS9_0",
+    "DdykPPEDFS9_3",
+    "DdykPPEDFS9_5",
+    "DdykPPEDFS9_1",
+    "DdykPPEDFS9_4",
+    "DdykPPEDFS9_2"
+   ],
+   "source": "DdykPPEDFS9",
+   "date": "2026-09-27",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-bavovna-24-7",
+   "cat": "sets",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Бавовняний комплект з рюшами"
+   },
+   "price": 600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Той самий комплект, у якому комфортно 24/7: м’яка бавовна, усе на еластичних резиночках, що добре тягнуться."
+   },
+   "details": [
+    {
+     "ru": "М’яка бавовна"
+    },
+    {
+     "ru": "Еластичні резиночки"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DduHgidjAIn_0",
+      "DduHgidjAIn_5",
+      "DduHgidjAIn_2"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DduHgidjAIn_1",
+      "DduHgidjAIn_3"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#ecb3c4",
+     "photos": [
+      "DduHgidjAIn_4",
+      "DdmJ78XMxjJ_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DduHgidjAIn_0",
+    "DduHgidjAIn_5",
+    "DduHgidjAIn_2",
+    "DduHgidjAIn_1",
+    "DduHgidjAIn_3",
+    "DduHgidjAIn_4",
+    "DdmJ78XMxjJ_f6"
+   ],
+   "source": "DduHgidjAIn",
+   "date": "2026-09-25",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-satyn-merezhyvo",
+   "cat": "sets",
+   "fabric": "satin",
+   "name": {
+    "ru": "Сатиновий комплект з мереживом"
+   },
+   "price": 799,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Сатинова тканина з красивим мереживним оздобленням — комплект, який додає жіночності навіть просто вдома."
+   },
+   "details": [
+    {
+     "ru": "Кольори: чорний + чорне мереживо · рожевий + біле мереживо · білий + коричневе мереживо"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mix",
+     "name": {
+      "ru": "Чорний · рожевий · білий"
+     },
+     "hex": "#ecb3c4",
+     "photos": [
+      "Dds-ulsscfX_0",
+      "Dds-ulsscfX_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dds-ulsscfX_0",
+    "Dds-ulsscfX_f9"
+   ],
+   "source": "Dds-ulsscfX",
+   "date": "2026-09-25",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-leo",
+   "cat": "sets",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Леопардовий комплект з твердою чашкою"
+   },
+   "price": 899,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "70",
+    "75",
+    "80",
+    "85",
+    "90"
+   ],
+   "lead": {
+    "ru": "Тверда чашечка чудово підтримує груди та красиво формує декольте, а трусики ідеально доповнюють комплект."
+   },
+   "details": [
+    {
+     "ru": "Тверда чашка"
+    },
+    {
+     "ru": "Чашка B, C, D"
+    },
+    {
+     "ru": "Об’єми 70–90"
+    }
+   ],
+   "colors": [
+    {
+     "id": "leo",
+     "name": {
+      "ru": "Леопард"
+     },
+     "hex": "#a87a4a",
+     "photos": [
+      "DdpIJ2njAF3_1",
+      "DdpIJ2njAF3_2",
+      "DdpIJ2njAF3_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DdpIJ2njAF3_1",
+    "DdpIJ2njAF3_2",
+    "DdpIJ2njAF3_3"
+   ],
+   "source": "DdpIJ2njAF3",
+   "date": "2026-09-23",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-sitochka",
+   "cat": "sets",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Комплект із сіточки"
+   },
+   "price": 600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Один із найтоповіших комплектів: дуже комфортна сіточка, підтримка грудей і зручна посадка трусиків."
+   },
+   "details": [
+    {
+     "ru": "Комфортна сіточка"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdbfpwMM1v7_f3",
+      "DdbfpwMM1v7_f0",
+      "DdbfpwMM1v7_f6"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "Ddmn-n_sIfi_f6",
+      "Ddmn-n_sIfi_f5",
+      "Ddmn-n_sIfi_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdbfpwMM1v7_f3",
+    "DdbfpwMM1v7_f0",
+    "DdbfpwMM1v7_f6",
+    "Ddmn-n_sIfi_f6",
+    "Ddmn-n_sIfi_f5",
+    "Ddmn-n_sIfi_f8"
+   ],
+   "source": "DdbfpwMM1v7",
+   "date": "2026-09-22",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-chervonyi",
+   "cat": "sets",
+   "fabric": "lace",
+   "name": {
+    "ru": "Червоний мереживний комплект"
+   },
+   "price": 499,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75C",
+    "80C",
+    "75D",
+    "80D"
+   ],
+   "lead": {
+    "ru": "Червоний — колір, який говорить сам за себе. Не лише красиво виглядає, а й чудово підтримує груди та комфортно сідає по фігурі."
+   },
+   "details": [
+    {
+     "ru": "Чашка C, D"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#6e1427",
+     "photos": [
+      "Ddi1ZFxjDPD_1",
+      "Ddi1ZFxjDPD_0",
+      "Ddi1ZFxjDPD_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddi1ZFxjDPD_1",
+    "Ddi1ZFxjDPD_0",
+    "Ddi1ZFxjDPD_2"
+   ],
+   "source": "Ddi1ZFxjDPD",
+   "date": "2026-09-21",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-push-up-slipy",
+   "cat": "sets",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Комплект push-up зі сліпами"
+   },
+   "price": 550,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75C",
+    "80C",
+    "85C"
+   ],
+   "lead": {
+    "ru": "Бюстгальтер з ефектом push-up ніжно підкреслює форму, а трусики-сліпи середньої посадки зручні на щодень і дуже жіночні."
+   },
+   "details": [
+    {
+     "ru": "Push-up"
+    },
+    {
+     "ru": "Чашка C, об’єми 75 · 80 · 85"
+    },
+    {
+     "ru": "Трусики 44 · 46 · 48"
+    }
+   ],
+   "colors": [
+    {
+     "id": "nude",
+     "name": {
+      "ru": "Тілесний з чорним"
+     },
+     "hex": "#e8c9b0",
+     "photos": [
+      "DdRN7m7DAed_0",
+      "DdRN7m7DAed_1",
+      "DdRN7m7DAed_2",
+      "DdRN7m7DAed_3",
+      "DdRN7m7DAed_4"
+     ]
+    }
+   ],
+   "photos": [
+    "DdRN7m7DAed_0",
+    "DdRN7m7DAed_1",
+    "DdRN7m7DAed_2",
+    "DdRN7m7DAed_3",
+    "DdRN7m7DAed_4"
+   ],
+   "source": "DdRN7m7DAed",
+   "date": "2026-09-14",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-push-up-bestseller",
+   "cat": "sets",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Гладкий комплект push-up"
+   },
+   "price": 1200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "Бестселер магазину: гладкий бюстгальтер із формованими чашками push-up дарує надійну підтримку й непомітний навіть під облягаючим одягом."
+   },
+   "details": [
+    {
+     "ru": "Формована чашка push-up на кісточках"
+    },
+    {
+     "ru": "Регульовані бретелі"
+    },
+    {
+     "ru": "Стрінги з м’якої еластичної тканини"
+    },
+    {
+     "ru": "Чашка B / C, об’єми 75 · 80 · 85"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dc-nT0lDJ-e_0",
+      "Dc-nT0lDJ-e_3",
+      "Dc-nT0lDJ-e_6"
+     ]
+    },
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#d9bfa4",
+     "photos": [
+      "Dc-nT0lDJ-e_4",
+      "Dc-nT0lDJ-e_1",
+      "Dc-nT0lDJ-e_7",
+      "Dani2mMDBUd_2"
+     ]
+    },
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "Dc-nT0lDJ-e_2",
+      "Dani2mMDBUd_0",
+      "Dc-nT0lDJ-e_5",
+      "Dc-nT0lDJ-e_8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc-nT0lDJ-e_0",
+    "Dc-nT0lDJ-e_3",
+    "Dc-nT0lDJ-e_6",
+    "Dc-nT0lDJ-e_4",
+    "Dc-nT0lDJ-e_1",
+    "Dc-nT0lDJ-e_7",
+    "Dani2mMDBUd_2",
+    "Dc-nT0lDJ-e_2",
+    "Dani2mMDBUd_0",
+    "Dc-nT0lDJ-e_5",
+    "Dc-nT0lDJ-e_8"
+   ],
+   "source": "Dc-nT0lDJ-e",
+   "date": "2026-09-07",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-kvitkova-sitochka",
+   "cat": "sets",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Білий комплект з квітковим принтом"
+   },
+   "price": 599,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Комплект із легкої сіточки білого кольору з ніжним квітковим принтом — щоб почуватися особливою щодня."
+   },
+   "details": [
+    {
+     "ru": "Легка сіточка"
+    },
+    {
+     "ru": "Розмір підберемо в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DcvW7HIMKr9_f0",
+      "DcvW7HIMKr9_f4",
+      "DcvW7HIMKr9_f2",
+      "DcvW7HIMKr9_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DcvW7HIMKr9_f0",
+    "DcvW7HIMKr9_f4",
+    "DcvW7HIMKr9_f2",
+    "DcvW7HIMKr9_f8"
+   ],
+   "source": "DcvW7HIMKr9",
+   "date": "2026-09-01",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-shovk",
+   "cat": "sets",
+   "fabric": "satin",
+   "name": {
+    "ru": "Шовковий комплект"
+   },
+   "price": 600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Ніжний шовк, який огортає тіло, — максимум комфорту і зручності."
+   },
+   "details": [
+    {
+     "ru": "Шовк"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DbTI1QTjBEf_0",
+      "Dciyw0hDEY7_4",
+      "DbTI1QTjBEf_1",
+      "Dciyw0hDEY7_0",
+      "Dciyw0hDEY7_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DbTI1QTjBEf_0",
+    "Dciyw0hDEY7_4",
+    "DbTI1QTjBEf_1",
+    "Dciyw0hDEY7_0",
+    "Dciyw0hDEY7_2"
+   ],
+   "source": "Dciyw0hDEY7",
+   "date": "2026-08-27",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-riushi-bezh",
+   "cat": "sets",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Бежевий комплект з рюшами"
+   },
+   "price": 600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Вишуканий бежевий відтінок, легкі рюші та неймовірно жіночний дизайн."
+   },
+   "details": [
+    {
+     "ru": "Легкі рюші"
+    }
+   ],
+   "colors": [
+    {
+     "id": "peach",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#f2c4a6",
+     "photos": [
+      "DcgMDv8DMUt_0",
+      "DcgMDv8DMUt_1",
+      "DcgMDv8DMUt_2",
+      "DcgMDv8DMUt_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DcgMDv8DMUt_0",
+    "DcgMDv8DMUt_1",
+    "DcgMDv8DMUt_2",
+    "DcgMDv8DMUt_3"
+   ],
+   "source": "DcgMDv8DMUt",
+   "date": "2026-08-26",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-satyn-riushi",
+   "cat": "sets",
+   "fabric": "satin",
+   "name": {
+    "ru": "Сатиновий комплект з рюшами"
+   },
+   "price": 550,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "Ніжний сатин, грайливі рюші та чотири кольори на вибір — кожен, щоб підкреслити твою жіночність."
+   },
+   "details": [
+    {
+     "ru": "Чашка B / C"
+    },
+    {
+     "ru": "Трусики S · M · L"
+    },
+    {
+     "ru": "Кольори: червоний · чорний · пісочний · білий"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DbY4RqeDMvq_0",
+      "DbY4RqeDMvq_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DbY4RqeDMvq_0",
+    "DbY4RqeDMvq_1"
+   ],
+   "source": "DbY4RqeDMvq",
+   "date": "2026-07-29",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-rubchyk",
+   "cat": "sets",
+   "fabric": "rib",
+   "name": {
+    "ru": "Комплект у рубчик"
+   },
+   "price": 600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75A/B",
+    "80A/B",
+    "85A/B"
+   ],
+   "lead": {
+    "ru": "Комфортний рубчик у трьох кольорах: стильний мокко, ніжний молочний і базовий чорний. Трусики-бразиліани, м’яка кісточка — зручність на щодень."
+   },
+   "details": [
+    {
+     "ru": "М’яка кісточка"
+    },
+    {
+     "ru": "Трусики S · M · L"
+    },
+    {
+     "ru": "Кольори: мокко · молочний · чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mocha",
+     "name": {
+      "ru": "Мокко"
+     },
+     "hex": "#8a6e5c",
+     "photos": [
+      "DbYCYI8DMLt_0"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DbYCYI8DMLt_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DbYCYI8DMLt_0",
+    "DbYCYI8DMLt_1"
+   ],
+   "source": "DbYCYI8DMLt",
+   "date": "2026-07-29",
+   "isNew": false
+  },
+  {
+   "slug": "biustgalter-anzhelika",
+   "cat": "bras",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Бюстгальтер «Анжеліка»"
+   },
+   "price": 530,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85",
+    "90",
+    "95"
+   ],
+   "lead": {
+    "ru": "Бюстгальтер форми «Анжеліка» — красива лінія декольте та жіночний силует. Для тих, хто знає, як непросто знайти красу на чашку E."
+   },
+   "details": [
+    {
+     "ru": "Чашка E"
+    },
+    {
+     "ru": "Об’єми 75 · 80 · 85 · 90 · 95"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mocha",
+     "name": {
+      "ru": "Мокко"
+     },
+     "hex": "#8a6e5c",
+     "photos": [
+      "DgvSOQ1xjGF_f6",
+      "DgvSOQ1xjGF_f3",
+      "DgvSOQ1xjGF_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DgvSOQ1xjGF_f6",
+    "DgvSOQ1xjGF_f3",
+    "DgvSOQ1xjGF_f9"
+   ],
+   "source": "DgvSOQ1xjGF",
+   "date": "2026-12-09",
+   "isNew": true
+  },
+  {
+   "slug": "biustgalter-hladkyi-base",
+   "cat": "bras",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Гладкий базовий бюстгальтер"
+   },
+   "price": 499,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "Три настрої — одна ідеальна посадка. Гладкий бюстгальтер тримає форму, приємний до тіла й не виділяється навіть під тонким трикотажем."
+   },
+   "details": [
+    {
+     "ru": "Чашка B"
+    },
+    {
+     "ru": "Об’єми 75 · 80 · 85"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Df11XQeDFER_2",
+      "Df11XQeDFER_0",
+      "Df11XQeDFER_1"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "Df11XQeDFER_0",
+      "Df11XQeDFER_1",
+      "Df11XQeDFER_2"
+     ]
+    },
+    {
+     "id": "leo",
+     "name": {
+      "ru": "Леопард"
+     },
+     "hex": "#a87a4a",
+     "photos": [
+      "Df11XQeDFER_1",
+      "Df11XQeDFER_0",
+      "Df11XQeDFER_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Df11XQeDFER_2",
+    "Df11XQeDFER_0",
+    "Df11XQeDFER_1"
+   ],
+   "source": "Df11XQeDFER",
+   "date": "2026-11-17",
+   "isNew": true
+  },
+  {
+   "slug": "biustgalter-bez-kistochok",
+   "cat": "bras",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Бюстгальтер без кісточок"
+   },
+   "price": 300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75B",
+    "80B",
+    "85B"
+   ],
+   "lead": {
+    "ru": "Модель, у якій комфорт відчувається з першої хвилини: без кісточок, з тонким поролоном для легкої підтримки й природної посадки."
+   },
+   "details": [
+    {
+     "ru": "Без кісточок"
+    },
+    {
+     "ru": "Тонкий поролон"
+    },
+    {
+     "ru": "Регульовані бретелі та застібка"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DewGxqzDDdF_3",
+      "DewGxqzDDdF_0"
+     ]
+    },
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#d9bfa4",
+     "photos": [
+      "DewGxqzDDdF_4",
+      "DewGxqzDDdF_1"
+     ]
+    },
+    {
+     "id": "mocha",
+     "name": {
+      "ru": "Мокко"
+     },
+     "hex": "#8a6e5c",
+     "photos": [
+      "DewGxqzDDdF_5",
+      "DewGxqzDDdF_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DewGxqzDDdF_3",
+    "DewGxqzDDdF_0",
+    "DewGxqzDDdF_4",
+    "DewGxqzDDdF_1",
+    "DewGxqzDDdF_5",
+    "DewGxqzDDdF_2"
+   ],
+   "source": "DewGxqzDDdF",
+   "date": "2026-10-21",
+   "isNew": false
+  },
+  {
+   "slug": "biustgalter-vyshyvka",
+   "cat": "bras",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Бюстгальтер з вишивкою без поролону"
+   },
+   "price": 580,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85",
+    "90"
+   ],
+   "lead": {
+    "ru": "Вишукана вишивка на прозорій сітці красиво підкреслює декольте, а широкі регульовані бретелі й подвійний пояс дають комфорт і гарну підтримку."
+   },
+   "details": [
+    {
+     "ru": "Без поролону, на кісточках"
+    },
+    {
+     "ru": "Подвійний пояс"
+    },
+    {
+     "ru": "Чашка C, D"
+    },
+    {
+     "ru": "Об’єми 75 · 80 · 85 · 90"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DejcgwJDKkp_0",
+      "DejcgwJDKkp_2"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DejcgwJDKkp_3",
+      "DejcgwJDKkp_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DejcgwJDKkp_0",
+    "DejcgwJDKkp_2",
+    "DejcgwJDKkp_3",
+    "DejcgwJDKkp_1"
+   ],
+   "source": "DejcgwJDKkp",
+   "date": "2026-10-16",
+   "isNew": false
+  },
+  {
+   "slug": "top-biustgalter-atlas",
+   "cat": "bras",
+   "fabric": "satin",
+   "name": {
+    "ru": "Атласний топ-бюстгальтер"
+   },
+   "price": 299,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M"
+   ],
+   "lead": {
+    "ru": "Ніжна атласна текстура з м’яким відблиском. Трикутна чашка підкреслює природні лінії, а широкий поясок знизу дає комфортну посадку протягом дня."
+   },
+   "details": [
+    {
+     "ru": "Гладкий атлас із легким сяйвом"
+    },
+    {
+     "ru": "Трикутна чашка, регульовані бретелі"
+    },
+    {
+     "ru": "Розмір M — на чашку A/B"
+    },
+    {
+     "ru": "Кольори: чорний · леопард · бежевий · білий"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mix",
+     "name": {
+      "ru": "Чорний · леопард · бежевий · білий"
+     },
+     "hex": "#a87a4a",
+     "photos": [
+      "DeJk22FDLW5_0",
+      "DeJk22FDLW5_1",
+      "DeJk22FDLW5_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DeJk22FDLW5_0",
+    "DeJk22FDLW5_1",
+    "DeJk22FDLW5_2"
+   ],
+   "source": "DeJk22FDLW5",
+   "date": "2026-10-06",
+   "isNew": false
+  },
+  {
+   "slug": "biustgalter-mikrofibra",
+   "cat": "bras",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Бюстгальтер із гладкої мікрофібри"
+   },
+   "price": 390,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "75",
+    "80",
+    "85"
+   ],
+   "lead": {
+    "ru": "М’який, комфортний і дуже приємний до тіла. Мікрофібра в тонку смужку виглядає лаконічно й красиво."
+   },
+   "details": [
+    {
+     "ru": "М’яка спинка"
+    },
+    {
+     "ru": "Застібка на 2 гачки, 4 положення"
+    },
+    {
+     "ru": "Чашки B та C"
+    },
+    {
+     "ru": "Кольори: білий · бежевий · чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mix",
+     "name": {
+      "ru": "Білий · бежевий · чорний"
+     },
+     "hex": "#d9bfa4",
+     "photos": [
+      "DeCIodWDJQR_0",
+      "DeCIodWDJQR_1",
+      "DeCIodWDJQR_2",
+      "DeCIodWDJQR_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DeCIodWDJQR_0",
+    "DeCIodWDJQR_1",
+    "DeCIodWDJQR_2",
+    "DeCIodWDJQR_3"
+   ],
+   "source": "DeCIodWDJQR",
+   "date": "2026-10-03",
+   "isNew": false
+  },
+  {
+   "slug": "trusyky-brazyliany-prynt",
+   "cat": "panties",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Бразиліани з ніжним принтом"
+   },
+   "price": 170,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Ті самі бразиліки, які хочеться забрати в кожному принті: сідають ідеально, не тиснуть, не перекручуються й не створюють дискомфорту."
+   },
+   "details": [
+    {
+     "ru": "Повномірна розмірна сітка"
+    },
+    {
+     "ru": "Дрібні квіткові мотиви та смужка"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Квіточки й смужка"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "Dgez94nkand_0",
+      "Dgez94nkand_5",
+      "Dgez94nkand_6",
+      "Dgez94nkand_4",
+      "DgvOGP5JU0F_1",
+      "DgvOGP5JU0F_3",
+      "DgvOGP5JU0F_2",
+      "Dgez94nkand_1",
+      "Dgez94nkand_8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dgez94nkand_0",
+    "Dgez94nkand_5",
+    "Dgez94nkand_6",
+    "Dgez94nkand_4",
+    "DgvOGP5JU0F_1",
+    "DgvOGP5JU0F_3",
+    "DgvOGP5JU0F_2",
+    "Dgez94nkand_1",
+    "Dgez94nkand_8"
+   ],
+   "source": "Dgez94nkand",
+   "date": "2026-12-03",
+   "isNew": true
+  },
+  {
+   "slug": "stringy-berrak",
+   "cat": "panties",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Стрінги BERRAK"
+   },
+   "price": 170,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Ідеальна база на кожен день — стрінги з натуральної бавовни, приємні до тіла."
+   },
+   "details": [
+    {
+     "ru": "Натуральна бавовна"
+    },
+    {
+     "ru": "Лаконічний крій"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий і сірий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DewXphesiju_0",
+      "DewXphesiju_f1",
+      "DewXphesiju_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DewXphesiju_0",
+    "DewXphesiju_f1",
+    "DewXphesiju_f7"
+   ],
+   "source": "DewXphesiju",
+   "date": "2026-10-21",
+   "isNew": false
+  },
+  {
+   "slug": "trusyky-atlas",
+   "cat": "panties",
+   "fabric": "satin",
+   "name": {
+    "ru": "Атласні трусики"
+   },
+   "price": 130,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M–L"
+   ],
+   "lead": {
+    "ru": "Попереджаємо: захочеться всі шість. Ніжне оздоблення й красиві відтінки — маленька радість для себе."
+   },
+   "details": [
+    {
+     "ru": "Кольори: чорний · червоний · шоколад · мокко · пудра · шампань"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mix",
+     "name": {
+      "ru": "Шість відтінків"
+     },
+     "hex": "#8a6e5c",
+     "photos": [
+      "DeZR33yDBG5_3",
+      "DeZR33yDBG5_1",
+      "DeZR33yDBG5_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DeZR33yDBG5_3",
+    "DeZR33yDBG5_1",
+    "DeZR33yDBG5_2"
+   ],
+   "source": "DeZR33yDBG5",
+   "date": "2026-10-12",
+   "isNew": false
+  },
+  {
+   "slug": "stringy-animal-set",
+   "cat": "panties",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Стрінги з анімалістичним принтом"
+   },
+   "price": 95,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Стрінги з сіточки з анімалістичним принтом — сама улюблена модель наших дівчат."
+   },
+   "details": [
+    {
+     "ru": "Сет із 3 трусиків — 285 ₴"
+    },
+    {
+     "ru": "Окремо — 95 ₴"
+    }
+   ],
+   "colors": [
+    {
+     "id": "animal",
+     "name": {
+      "ru": "Леопард і зебра"
+     },
+     "hex": "#a9a9a6",
+     "photos": [
+      "Ddi1-NBDFei_1",
+      "Ddi1-NBDFei_0",
+      "Ddi1-NBDFei_3"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddi1-NBDFei_1",
+    "Ddi1-NBDFei_0",
+    "Ddi1-NBDFei_3"
+   ],
+   "source": "Ddi1-NBDFei",
+   "date": "2026-09-21",
+   "isNew": false
+  },
+  {
+   "slug": "trusyky-shovk-sitochka",
+   "cat": "panties",
+   "fabric": "satin",
+   "name": {
+    "ru": "Шовкові трусики із сіточкою"
+   },
+   "price": 140,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Ніжний шовк у поєднанні з витонченою сіточкою — виглядають делікатно, а на тілі сидять комфортно й жіночно."
+   },
+   "details": [
+    {
+     "ru": "Кольори: чорний · коричневий · фіолетовий · молочний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mix",
+     "name": {
+      "ru": "Чотири кольори"
+     },
+     "hex": "#8a6e5c",
+     "photos": [
+      "DdbUygpMjNV_f0",
+      "DdbUygpMjNV_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DdbUygpMjNV_f0",
+    "DdbUygpMjNV_f7"
+   ],
+   "source": "DdbUygpMjNV",
+   "date": "2026-09-18",
+   "isNew": false
+  },
+  {
+   "slug": "stringy-merezhyvni",
+   "cat": "panties",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживні стрінги"
+   },
+   "price": 120,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Одна з улюблених моделей: м’який матеріал, зручна посадка і регулювання під себе."
+   },
+   "details": [
+    {
+     "ru": "Регульована посадка"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mix",
+     "name": {
+      "ru": "Чорний · бежевий · білий"
+     },
+     "hex": "#e8c9b0",
+     "photos": [
+      "DdRPpFlDAsb_0",
+      "DdRPpFlDAsb_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DdRPpFlDAsb_0",
+    "DdRPpFlDAsb_1"
+   ],
+   "source": "DdRPpFlDAsb",
+   "date": "2026-09-14",
+   "isNew": false
+  },
+  {
+   "slug": "stringy-bavovna",
+   "cat": "panties",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Бавовняні стрінги"
+   },
+   "price": 105,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Ніжні, зручні та приємні до тіла — ідеальний варіант на кожен день."
+   },
+   "details": [
+    {
+     "ru": "Комфортна бавовна"
+    },
+    {
+     "ru": "5 кольорів на вибір"
+    },
+    {
+     "ru": "Розмір підберемо в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mix",
+     "name": {
+      "ru": "П’ять кольорів"
+     },
+     "hex": "#ecb3c4",
+     "photos": [
+      "DcDSWebDMsP_0",
+      "DcDSWebDMsP_1",
+      "DcDSWebDMsP_2",
+      "DcDSWebDMsP_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DcDSWebDMsP_0",
+    "DcDSWebDMsP_1",
+    "DcDSWebDMsP_2",
+    "DcDSWebDMsP_3"
+   ],
+   "source": "DcDSWebDMsP",
+   "date": "2026-08-15",
+   "isNew": false
+  },
+  {
+   "slug": "trusyky-merezhyvni",
+   "cat": "panties",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживні трусики"
+   },
+   "price": 135,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Модель, яка вкрала ваші сердечка, щойно потрапила на вітрину, — знову в наявності."
+   },
+   "details": [
+    {
+     "ru": "4 пари — 540 ₴"
+    },
+    {
+     "ru": "Розмір підберемо в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mix",
+     "name": {
+      "ru": "Чорний · білий · бежевий · сірий"
+     },
+     "hex": "#a9a9a6",
+     "photos": [
+      "Db-_LL3DJg__0",
+      "Db-_LL3DJg__1"
+     ]
+    }
+   ],
+   "photos": [
+    "Db-_LL3DJg__0",
+    "Db-_LL3DJg__1"
+   ],
+   "source": "Db-_LL3DJg_",
+   "date": "2026-08-13",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-poias-garterky",
+   "cat": "sexy",
+   "fabric": "lace",
+   "name": {
+    "ru": "Комплект з поясом і гартерками"
+   },
+   "price": 699,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Комплект, що поєднує ніжність, спокусливість і красиві деталі: бюстгальтер, стрінги, пояс і гартерки."
+   },
+   "details": [
+    {
+     "ru": "Бюстгальтер + стрінги + пояс + гартерки"
+    },
+    {
+     "ru": "Стрінги з регулюванням"
+    },
+    {
+     "ru": "Поліестер"
+    },
+    {
+     "ru": "Кольори: пудра · бежевий · чорний · червоний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfM7SYIMU4k_0",
+      "DfM7SYIMU4k_f0",
+      "DfM7SYIMU4k_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfM7SYIMU4k_0",
+    "DfM7SYIMU4k_f0",
+    "DfM7SYIMU4k_f9"
+   ],
+   "source": "DfM7SYIMU4k",
+   "date": "2026-11-01",
+   "isNew": true
+  },
+  {
+   "slug": "trusyky-perlyny",
+   "cat": "sexy",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживні трусики з перлинами"
+   },
+   "price": 180,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S/M"
+   ],
+   "lead": {
+    "ru": "Неймовірно вишукана мереживна модель з акцентними перлинами — для тих, хто любить дещо особливе."
+   },
+   "details": [
+    {
+     "ru": "Розмір S/M"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DeJoYMPDD9J_1",
+      "DeJoYMPDD9J_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DeJoYMPDD9J_1",
+    "DeJoYMPDD9J_2"
+   ],
+   "source": "DeJoYMPDD9J",
+   "date": "2026-10-06",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-poias-garteramy",
+   "cat": "sexy",
+   "fabric": "lace",
+   "name": {
+    "ru": "Комплект із поясом і гартерами"
+   },
+   "price": 699,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Бюстгальтер, трусики-стрінги та пояс із гартерами — поєднання, яке створює неймовірно жіночний силует."
+   },
+   "details": [
+    {
+     "ru": "Бюстгальтер + стрінги + пояс із гартерами"
+    },
+    {
+     "ru": "Кольори: червоний · чорний · рожевий · білий"
+    },
+    {
+     "ru": "Розмір підберемо в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DdyjhDejL2M_2",
+      "DdyjhDejL2M_1"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdyjhDejL2M_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DdyjhDejL2M_2",
+    "DdyjhDejL2M_1",
+    "DdyjhDejL2M_3"
+   ],
+   "source": "DdyjhDejL2M",
+   "date": "2026-09-27",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-vyshyvka-pidviazky",
+   "cat": "sexy",
+   "fabric": "mesh",
+   "name": {
+    "ru": "Комплект із квітковою вишивкою та підв’язками"
+   },
+   "price": 890,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "L"
+   ],
+   "lead": {
+    "ru": "Ніжна сіточка, яскрава квіткова вишивка, пояс і підв’язки — для тих, хто любить ефект «вау»."
+   },
+   "details": [
+    {
+     "ru": "Пояс і підв’язки в комплекті"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DdLrWfhDNRn_0",
+      "DdLrWfhDNRn_1",
+      "DdLrWfhDNRn_2",
+      "DdLrWfhDNRn_3",
+      "DdLrWfhDNRn_4"
+     ]
+    }
+   ],
+   "photos": [
+    "DdLrWfhDNRn_0",
+    "DdLrWfhDNRn_1",
+    "DdLrWfhDNRn_2",
+    "DdLrWfhDNRn_3",
+    "DdLrWfhDNRn_4"
+   ],
+   "source": "DdLrWfhDNRn",
+   "date": "2026-09-12",
+   "isNew": false
+  },
+  {
+   "slug": "set-spidnychka-garteri",
+   "cat": "sexy",
+   "fabric": "satin",
+   "name": {
+    "ru": "Сет зі спідничкою та гартерами"
+   },
+   "price": 899,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Комплект, який буквально «збиває з ніг»: чокер, бюстгальтер, трусики, міні-спідничка та гартери."
+   },
+   "details": [
+    {
+     "ru": "Чокер + бюст + трусики + спідниця + гартери"
+    },
+    {
+     "ru": "Бюстгальтер з атласу на кісточках, без поролону"
+    },
+    {
+     "ru": "Спідничка з атласу та прозорої сітки з підв’язками"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdCeCVCjJQt_2",
+      "DdCeCVCjJQt_0"
+     ]
+    },
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DbU_VAHsI6y_f2",
+      "DbU_VAHsI6y_f0",
+      "DbU_VAHsI6y_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DdCeCVCjJQt_2",
+    "DdCeCVCjJQt_0",
+    "DbU_VAHsI6y_f2",
+    "DbU_VAHsI6y_f0",
+    "DbU_VAHsI6y_f5"
+   ],
+   "source": "DdCeCVCjJQt",
+   "date": "2026-09-08",
+   "isNew": false
+  },
+  {
+   "slug": "maska",
+   "cat": "sexy",
+   "fabric": "acc",
+   "name": {
+    "ru": "Маска"
+   },
+   "price": 450,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Акцентний аксесуар для тих образів, де хочеться додати трохи сміливості та спокусливості."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DdES3KBDJ9S_0",
+      "DdES3KBDJ9S_2"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdES3KBDJ9S_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DdES3KBDJ9S_0",
+    "DdES3KBDJ9S_2",
+    "DdES3KBDJ9S_1"
+   ],
+   "source": "DdES3KBDJ9S",
+   "date": "2026-09-09",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-merezhyvo-bezheva-sitochka",
+   "cat": "sexy",
+   "fabric": "lace",
+   "name": {
+    "ru": "Комплект з мережива та бежевої сіточки"
+   },
+   "price": 699,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Звабливий набір із поєднанням мережива та бежевої сіточки."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний з бежевим"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DcjDZJujC9D_0",
+      "DcjDZJujC9D_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DcjDZJujC9D_0",
+    "DcjDZJujC9D_1"
+   ],
+   "source": "DcjDZJujC9D",
+   "date": "2026-08-27",
+   "isNew": false
+  },
+  {
+   "slug": "bodistoking-merezhyvo",
+   "cat": "sexy",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживна сіточка на все тіло"
+   },
+   "price": 500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Ефектна модель, яка красиво підкреслює силует і додає образу особливої впевненості."
+   },
+   "details": [
+    {
+     "ru": "Мереживна сіточка"
+    },
+    {
+     "ru": "Один розмір"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dbz4w4PDBhh_0",
+      "Dbz4w4PDBhh_1",
+      "Dbz4w4PDBhh_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dbz4w4PDBhh_0",
+    "Dbz4w4PDBhh_1",
+    "Dbz4w4PDBhh_2"
+   ],
+   "source": "Dbz4w4PDBhh",
+   "date": "2026-09-04",
+   "isNew": false
+  },
+  {
+   "slug": "trusyky-atlasni-strichky",
+   "cat": "sexy",
+   "fabric": "satin",
+   "name": {
+    "ru": "Трусики з атласними стрічками"
+   },
+   "price": 170,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Дуже ефектні трусики з атласними стрічками — для особливого настрою та впевненості в собі."
+   },
+   "details": [
+    {
+     "ru": "One Size"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "Dbl0r6WDGHK_0",
+      "Dbl0r6WDGHK_2"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dbl0r6WDGHK_1",
+      "Dbl0r6WDGHK_4"
+     ]
+    }
+   ],
+   "photos": [
+    "Dbl0r6WDGHK_0",
+    "Dbl0r6WDGHK_2",
+    "Dbl0r6WDGHK_1",
+    "Dbl0r6WDGHK_4"
+   ],
+   "source": "Dbl0r6WDGHK",
+   "date": "2026-08-03",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-shovk-merezhyvo-poias",
+   "cat": "sexy",
+   "fabric": "satin",
+   "name": {
+    "ru": "Червоний комплект з шовку й мережива"
+   },
+   "price": 699,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Шовк у поєднанні з мереживом, соковитий колір і сексуальний пояс — ідеально все для першого побачення."
+   },
+   "details": [
+    {
+     "ru": "Пояс у комплекті"
+    },
+    {
+     "ru": "Розмір підберемо в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "Dbaq9zUsO1R_f0",
+      "Dbaq9zUsO1R_f3",
+      "Dbaq9zUsO1R_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "Dbaq9zUsO1R_f0",
+    "Dbaq9zUsO1R_f3",
+    "Dbaq9zUsO1R_f7"
+   ],
+   "source": "Dbaq9zUsO1R",
+   "date": "2026-07-30",
+   "isNew": false
+  },
+  {
+   "slug": "pizhama-top-shorty",
+   "cat": "home",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Піжама: топ і шорти"
+   },
+   "price": 750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Топ і шорти красиво сідають по фігурі, але не облягають і не сковують рухів. Легка, практично не відчувається на тілі."
+   },
+   "details": [
+    {
+     "ru": "92% поліамід, 8% еластан"
+    },
+    {
+     "ru": "Не втрачає форму після прання"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#6e1427",
+     "photos": [
+      "DdmrCx8jE_g_3",
+      "DdmrCx8jE_g_1"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdmrCx8jE_g_2",
+      "DdmrCx8jE_g_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdmrCx8jE_g_3",
+    "DdmrCx8jE_g_1",
+    "DdmrCx8jE_g_2",
+    "DdmrCx8jE_g_0"
+   ],
+   "source": "DdmrCx8jE_g",
+   "date": "2026-09-23",
+   "isNew": false
+  },
+  {
+   "slug": "pizhama-shovk-merezhyvo",
+   "cat": "home",
+   "fabric": "satin",
+   "name": {
+    "ru": "Шовкова піжамка з мереживом"
+   },
+   "price": 799,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Ніжний шовк і красиве мереживо: топ на зав’язках і вільні шортики з комфортною резиночкою."
+   },
+   "details": [
+    {
+     "ru": "Топ на зав’язках"
+    },
+    {
+     "ru": "Вільні шорти на резинці"
+    },
+    {
+     "ru": "Кольори: коричневий · чорний · червоний · білий"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DdbeihPjA5Q_1",
+      "DdbeihPjA5Q_0"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DdbeihPjA5Q_2",
+      "DdbeihPjA5Q_4"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdbeihPjA5Q_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DdbeihPjA5Q_1",
+    "DdbeihPjA5Q_0",
+    "DdbeihPjA5Q_2",
+    "DdbeihPjA5Q_4",
+    "DdbeihPjA5Q_3"
+   ],
+   "source": "DdbeihPjA5Q",
+   "date": "2026-09-18",
+   "isNew": false
+  },
+  {
+   "slug": "pizhama-vafelka",
+   "cat": "home",
+   "fabric": "rib",
+   "name": {
+    "ru": "Піжама з вафельки"
+   },
+   "price": 699,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Піжама, в якій хочеться і спати, і красиво ходити по дому: кофтинка на зав’язках і шортики з матеріалу «вафелька»."
+   },
+   "details": [
+    {
+     "ru": "Кофтинка на зав’язках + шорти"
+    },
+    {
+     "ru": "Кольори: чорний · рожевий · пудра"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdTpE_CsS_t_0",
+      "DdTpE_CsS_t_f5",
+      "DdTpE_CsS_t_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DdTpE_CsS_t_0",
+    "DdTpE_CsS_t_f5",
+    "DdTpE_CsS_t_f4"
+   ],
+   "source": "DdTpE_CsS_t",
+   "date": "2026-09-15",
+   "isNew": false
+  },
+  {
+   "slug": "pizhama-shovk-armani",
+   "cat": "home",
+   "fabric": "satin",
+   "name": {
+    "ru": "Комплект із шовку армані"
+   },
+   "price": 799,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Комфортний шовк армані, мереживо і грайливі зав’язочки — бути красивою вдома важливо."
+   },
+   "details": [
+    {
+     "ru": "Шовк армані з мереживом"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DcnutKNjCK__0",
+      "DcnutKNjCK__1"
+     ]
+    }
+   ],
+   "photos": [
+    "DcnutKNjCK__0",
+    "DcnutKNjCK__1"
+   ],
+   "source": "DcnutKNjCK_",
+   "date": "2026-08-29",
+   "isNew": false
+  },
+  {
+   "slug": "domashnii-komplekt",
+   "cat": "home",
+   "fabric": "rib",
+   "name": {
+    "ru": "Домашній комплект: футболка і шорти"
+   },
+   "price": 670,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Легкий, стильний і неймовірно комфортний — для домашнього відпочинку, затишних ранків і теплих вечорів."
+   },
+   "details": [
+    {
+     "ru": "Розмір підберемо в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DbsFK4YjGiK_0"
+     ]
+    },
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#b9cfe6",
+     "photos": [
+      "DbsFK4YjGiK_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DbsFK4YjGiK_0",
+    "DbsFK4YjGiK_1"
+   ],
+   "source": "DbsFK4YjGiK",
+   "date": "2026-08-06",
+   "isNew": false
+  },
+  {
+   "slug": "sport-mikrorubchyk",
+   "cat": "tops",
+   "fabric": "rib",
+   "name": {
+    "ru": "Спортивний комплект у мікрорубчик"
+   },
+   "price": 349,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S/M"
+   ],
+   "lead": {
+    "ru": "Базовий, зручний і симпатичний: ніжний бавовняний мікрорубчик, бюстик зі знімними вкладками та сліпи середньої посадки."
+   },
+   "details": [
+    {
+     "ru": "Бавовняний мікрорубчик"
+    },
+    {
+     "ru": "Знімні поролонові вкладки"
+    },
+    {
+     "ru": "Регульовані бретелі"
+    },
+    {
+     "ru": "S/M — чашка B/C"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#d9bfa4",
+     "photos": [
+      "DfCeOqGMG_o_0",
+      "DfCeOqGMG_o_f3",
+      "DfCeOqGMG_o_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DfCeOqGMG_o_0",
+    "DfCeOqGMG_o_f3",
+    "DfCeOqGMG_o_f0"
+   ],
+   "source": "DfCeOqGMG_o",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "sport-top-rubchyk",
+   "cat": "tops",
+   "fabric": "rib",
+   "name": {
+    "ru": "Спортивний комплект-топ у рубчик"
+   },
+   "price": 370,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Топовий сет у рубчик з контрастною білою резинкою: дуже м’який, універсальний — під повсякденний одяг і для домашнього відпочинку."
+   },
+   "details": [
+    {
+     "ru": "One Size — ідеально на S–M"
+    },
+    {
+     "ru": "Топ на резинці + трусики з високою посадкою"
+    },
+    {
+     "ru": "Кольори: білий · меланж · графіт · зелений · чорний · бордо"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DeZLeYyjGF-_0",
+      "DeZLeYyjGF-_1",
+      "DdZeDipMrnW_f4"
+     ]
+    },
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#6e1427",
+     "photos": [
+      "DdZeDipMrnW_f2"
+     ]
+    },
+    {
+     "id": "green",
+     "name": {
+      "ru": "Зелений"
+     },
+     "hex": "#2f4a3a",
+     "photos": [
+      "DdZeDipMrnW_f3"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DdZeDipMrnW_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeZLeYyjGF-_0",
+    "DeZLeYyjGF-_1",
+    "DdZeDipMrnW_f4",
+    "DdZeDipMrnW_f2",
+    "DdZeDipMrnW_f3",
+    "DdZeDipMrnW_f0"
+   ],
+   "source": "DeZLeYyjGF-",
+   "date": "2026-10-12",
+   "isNew": false
+  },
+  {
+   "slug": "top-bando",
+   "cat": "tops",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Топ-бандо"
+   },
+   "price": 180,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Не знаємо комфортнішої речі: носи як елемент одягу чи як білизну — як тобі зручно."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Беж"
+     },
+     "hex": "#d9bfa4",
+     "photos": [
+      "DcjD1MKMczd_f4"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DcjD1MKMczd_f6"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DcjD1MKMczd_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DcjD1MKMczd_f4",
+    "DcjD1MKMczd_f6",
+    "DcjD1MKMczd_f8"
+   ],
+   "source": "DcjD1MKMczd",
+   "date": "2026-08-27",
+   "isNew": false
+  },
+  {
+   "slug": "top-bezshovnyi",
+   "cat": "tops",
+   "fabric": "smooth",
+   "name": {
+    "ru": "Ультратонкий топ зі знімними шлейками"
+   },
+   "price": 369,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46–48"
+   ],
+   "lead": {
+    "ru": "Топ легко замінить класичний бюстгальтер: вшита чашка тримає форму, а шлейки можна зняти."
+   },
+   "details": [
+    {
+     "ru": "Вшита чашка"
+    },
+    {
+     "ru": "Знімні шлейки"
+    },
+    {
+     "ru": "Універсальний 46–48, на чашку B–C"
+    },
+    {
+     "ru": "92% поліамід, 8% еластан"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DaiDEDljIGD_0",
+      "DaiDEDljIGD_1"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DaiDEDljIGD_2",
+      "DaiDEDljIGD_3"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DaiDEDljIGD_4"
+     ]
+    }
+   ],
+   "photos": [
+    "DaiDEDljIGD_0",
+    "DaiDEDljIGD_1",
+    "DaiDEDljIGD_2",
+    "DaiDEDljIGD_3",
+    "DaiDEDljIGD_4"
+   ],
+   "source": "DaiDEDljIGD",
+   "date": "2026-07-08",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "lace": {
+   "ru": "Мереживо"
+  },
+  "mesh": {
+   "ru": "Сіточка"
+  },
+  "satin": {
+   "ru": "Шовк і атлас"
+  },
+  "cotton": {
+   "ru": "Бавовна"
+  },
+  "smooth": {
+   "ru": "Гладкі, мікрофібра"
+  },
+  "rib": {
+   "ru": "Рубчик і вафелька"
+  },
+  "acc": {
+   "ru": "Аксесуари"
+  }
+ },
+ "cats": [
+  {
+   "id": "sets",
+   "name": {
+    "ru": "Комплекти"
+   },
+   "lead": {
+    "ru": "Мереживо, сіточка, шовк і бавовна"
+   },
+   "cover": "DeNKPMMjEBY_0"
+  },
+  {
+   "id": "bras",
+   "name": {
+    "ru": "Бюстгальтери"
+   },
+   "lead": {
+    "ru": "Від чашки A до E"
+   },
+   "cover": "DejcgwJDKkp_0"
+  },
+  {
+   "id": "panties",
+   "name": {
+    "ru": "Трусики"
+   },
+   "lead": {
+    "ru": "Стрінги, бразиліани, сліпи"
+   },
+   "cover": "Dgez94nkand_5"
+  },
+  {
+   "id": "sexy",
+   "name": {
+    "ru": "Sexy"
+   },
+   "lead": {
+    "ru": "Пояси, гартери, сети"
+   },
+   "cover": "DcjDZJujC9D_0"
+  },
+  {
+   "id": "home",
+   "name": {
+    "ru": "Піжами"
+   },
+   "lead": {
+    "ru": "Шовк, мереживо, вафелька"
+   },
+   "cover": "DcnutKNjCK__0"
+  },
+  {
+   "id": "tops",
+   "name": {
+    "ru": "Топи та спорт"
+   },
+   "lead": {
+    "ru": "Бандо, рубчик, безшовні топи"
+   },
+   "cover": "DeZLeYyjGF-_0"
+  }
+ ],
+ "ed": {
+  "DeNKPMMjEBY_0": [
+   1400,
+   1867
+  ],
+  "DfMzWsFjHv9_2": [
+   1400,
+   1867
+  ],
+  "DeyzOwHjDXx_3": [
+   426,
+   568
+  ],
+  "DdLrWfhDNRn_0": [
+   1289,
+   1712
+  ],
+  "DdyjhDejL2M_2": [
+   750,
+   937
+  ],
+  "DdCeCVCjJQt_2": [
+   720,
+   960
+  ],
+  "DcnutKNjCK__0": [
+   1085,
+   1446
+  ],
+  "DdmrCx8jE_g_3": [
+   1289,
+   1710
+  ],
+  "DdTpE_CsS_t_0": [
+   828,
+   1470
+  ],
+  "Dck8OWXjHcj_4": [
+   853,
+   1137
+  ],
+  "DdykPPEDFS9_0": [
+   853,
+   1137
+  ],
+  "Det6_WqDh0-_0": [
+   750,
+   1000
+  ],
+  "DfrvtxTjD4d_6": [
+   988,
+   1317
+  ],
+  "DewGxqzDDdF_4": [
+   1400,
+   1867
+  ],
+  "Dc-nT0lDJ-e_4": [
+   666,
+   888
+  ],
+  "DeHQBmGjGae_3": [
+   1400,
+   1867
+  ],
+  "Db8hry2jL_8_3": [
+   853,
+   1137
+  ],
+  "Dbsu9xIMJzE_0": [
+   1400,
+   1865
+  ],
+  "DeNKPMMjEBY_5": [
+   1400,
+   1867
+  ],
+  "Dc-nT0lDJ-e_0": [
+   666,
+   888
+  ],
+  "Ddi0eu1jMSA_0": [
+   848,
+   1136
+  ],
+  "DduHgidjAIn_0": [
+   1000,
+   1000
+  ],
+  "DeyzOwHjDXx_7": [
+   853,
+   1137
+  ],
+  "DfrvtxTjD4d_2": [
+   951,
+   1269
+  ],
+  "Dc-nT0lDJ-e_2": [
+   666,
+   888
+  ],
+  "DcBKYdojCp1_1": [
+   853,
+   1137
+  ]
+ }
+}
