@@ -12,6 +12,7 @@
 - Home (`src/app/[lang]/page.tsx` + `HOME` in content.ts): hero (комплекти / піжами / sexy) → 2 big + 4 small category
   tiles → новинки (hanger-only shots last, `HOME.freshLast`) → «Обирають найчастіше» trio → reels «На тілі» (public/video)
   → Sexy rail → gift certificate banner → store banner (address, hours) → Instagram row.
+- Live: https://tilky-tobi.vercel.app (user's own Vercel, team plvn — NOT vladgogal/ship.sh); redeploy `vercel deploy --prod --yes --scope plvn1`. GitHub plvn-code/tilky-tobi.
 - Wordmark «TILKY TOBI» (text, Playfair); favicon/OG from `scripts/brand.py`.
 - Screenshots: `node ~/Desktop/_ig/cdpshot.mjs <url> <out.png> <width> [mobile=1]` (pass `0` for desktop).
 - domino.ua fonts: Gill Sans Nova (paid) → system Gill Sans on Apple devices → Alegreya Sans; Playfair Display as is.

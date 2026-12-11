@@ -9,7 +9,7 @@
   як підібрати розмір, подарунковий сертифікат, контакти. Reels: 4 muted loops. Favicon + link preview.
 
 ## Not done yet
-- Not on GitHub / Vercel yet. noindex until the real domain (`NEXT_PUBLIC_ALLOW_INDEXING=true`).
+- Live 2026-12-11: https://tilky-tobi.vercel.app — Vercel on the user's OWN account (team plvn, default CLI login, not vladgogal), project tilky-tobi; GitHub https://github.com/plvn-code/tilky-tobi (public). Redeploy: `vercel deploy --prod --yes --scope plvn1`. noindex until the real domain (`NEXT_PUBLIC_ALLOW_INDEXING=true`).
 
 ## Questions for the client
 1. Logo — we set «TILKY TOBI» in Playfair Display capitals (as on their bag). Send the logo file if there is one.
